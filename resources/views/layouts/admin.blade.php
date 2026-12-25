@@ -381,11 +381,11 @@
       class="dashboard-topbar sticky-top bg-dark shadow"
       data-bs-theme="dark"
     >
-      <a class="navbar-brand fs-6 text-white" href="{{ route('admin.dashboard') }}">اسم الشركة</a>
+      <a class="navbar-brand fs-6 text-white" href="{{ route('filament.panel.pages.dashboard') }}">اسم الشركة</a>
       <form
         class="dashboard-topbar-search m-0"
         role="search"
-        action="{{ route('admin.products.index') }}"
+        action="{{ route('filament.panel.resources.products.index') }}"
         method="GET"
       >
         <input
@@ -453,9 +453,9 @@
               <ul class="nav flex-column">
                 <li class="nav-item">
                   <a
-                    class="nav-link d-flex align-items-center gap-2 {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}"
-                    href="{{ route('admin.dashboard') }}"
-                    @if (request()->routeIs('admin.dashboard')) aria-current="page" @endif
+                    class="nav-link d-flex align-items-center gap-2 {{ request()->routeIs('filament.panel.pages.dashboard') ? 'active' : '' }}"
+                    href="{{ route('filament.panel.pages.dashboard') }}"
+                    @if (request()->routeIs('filament.panel.pages.dashboard')) aria-current="page" @endif
                   >
                     <svg class="bi" aria-hidden="true">
                       <use xlink:href="#house-fill"></use>
@@ -465,9 +465,9 @@
                 </li>
                 <li class="nav-item">
                   <a
-                    class="nav-link d-flex align-items-center gap-2 {{ request()->routeIs('admin.categories.*') ? 'active' : '' }}"
-                    href="{{ route('admin.categories.index') }}"
-                    @if (request()->routeIs('admin.categories.*')) aria-current="page" @endif
+                    class="nav-link d-flex align-items-center gap-2 {{ request()->routeIs('filament.panel.resources.categories.*') ? 'active' : '' }}"
+                    href="{{ route('filament.panel.resources.categories.index') }}"
+                    @if (request()->routeIs('filament.panel.resources.categories.*')) aria-current="page" @endif
                   >
                     <svg class="bi" viewBox="0 0 16 16" aria-hidden="true">
                       <path
@@ -479,9 +479,9 @@
                 </li>
                 <li class="nav-item">
                   <a
-                    class="nav-link d-flex align-items-center gap-2 {{ request()->routeIs('admin.products.*') ? 'active' : '' }}"
-                    href="{{ route('admin.products.index') }}"
-                    @if (request()->routeIs('admin.products.*')) aria-current="page" @endif
+                    class="nav-link d-flex align-items-center gap-2 {{ request()->routeIs('filament.panel.resources.products.*') ? 'active' : '' }}"
+                    href="{{ route('filament.panel.resources.products.index') }}"
+                    @if (request()->routeIs('filament.panel.resources.products.*')) aria-current="page" @endif
                   >
                     <svg class="bi" aria-hidden="true">
                       <use xlink:href="#cart"></use>
